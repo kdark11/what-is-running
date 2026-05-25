@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.moved-aside
+*.swp
+*.swo
+Package.resolved
